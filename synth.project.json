@@ -3,7 +3,7 @@
   "name": "diplacodes-bipunctata",
   "domain": "biosphere",
   "work_packet": "TW-18",
-  "entity_iri": "https://ecopunk.org/entity/taxa/diplacodes-bipunctata",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/diplacodes-bipunctata",
   "entry_source": "source/diplacodes-bipunctata.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

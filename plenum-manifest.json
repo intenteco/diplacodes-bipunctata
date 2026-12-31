@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/diplacodes-bipunctata",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/diplacodes-bipunctata",
   "slug": "diplacodes-bipunctata",
   "title": "Diplacodes bipunctata (Wandering Percher)",
   "source_repo": "eco-intent",

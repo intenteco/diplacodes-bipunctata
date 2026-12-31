@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 145408,
-    "path": "\\\\?\\C:\\github\\eco-intent\\diplacodes-bipunctata\\dist\\diplacodes-bipunctata.10d",
+    "path": "\\/?/<workspace>/eco-intent/diplacodes-bipunctata/dist/diplacodes-bipunctata.10d",
     "sha256": "1e1e6a9c2bfe48477ea707c4f30ac1536c6df26e1ec0cf39e69a4d7b2c17c8ba"
   },
   "textures": {
